@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Currículo - Desenvolvedor Web</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #f4f6f9;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .sidebar {
+            background: #0f172a;
+            color: white;
+            padding: 40px 30px;
+        }
+
+        .sidebar img {
+            width: 140px;
+            height: auto;
+            border-radius: 5%;
+            display: block;
+            margin: auto;
+            border: 4px solid #38bdf8;
+        }
+
+        .name {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .name h1 {
+            margin: 0;
+            font-size: 26px;
+        }
+
+        .name span {
+            color: #38bdf8;
+            font-size: 14px;
+        }
+
+        .section {
+            margin-top: 40px;
+        }
+
+        .section h2 {
+            font-size: 16px;
+            border-bottom: 2px solid #38bdf8;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+        .info {
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .info i {
+            width: 20px;
+            color: #38bdf8;
+        }
+
+        .skills span {
+            display: block;
+            background: #1e293b;
+            padding: 8px;
+            margin-bottom: 8px;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .main {
+            padding: 50px;
+        }
+
+        .main h2 {
+            border-left: 5px solid #38bdf8;
+            padding-left: 10px;
+        }
+
+        .job {
+            margin-bottom: 25px;
+        }
+
+        .job h3 {
+            margin-bottom: 5px;
+        }
+
+        .job span {
+            font-size: 13px;
+            color: #666;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        ul li {
+            margin-bottom: 6px;
+        }
+
+        @media(max-width:900px) {
+
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+            .sidebar {
+                text-align: center;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="sidebar">
+
+            <img src="israel.jpeg" alt="foto">
+
+            <div class="name">
+                <h1>Israel Andrade</h1>
+                <span>Desenvolvedor Web Full Stack</span>
+            </div>
+
+            <div class="section">
+                <h2>Contato</h2>
+
+                <div class="info"><i class="fa fa-phone"></i> (75) 99871-8804</div>
+                <div class="info"><i class="fa fa-brands fa-instagram"></i> @israeldevofc</div>
+                <div class="info"><i class="fa fa-envelope"></i> israeldevoficial@gmail.com</div>
+                <div class="info"><i class="fa fa-location-dot"></i> Bahia, Brasil</div>
+
+            </div>
+
+            <div class="section">
+                <h2>Habilidades</h2>
+
+                <div class="skills">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>PHP</span>
+                    <span>Laravel</span>
+                    <span>MySQL</span>
+                    <span>Bootstrap</span>
+                    <span>API REST</span>
+                    <span>Git</span>
+                </div>
+
+            </div>
+
+            <div class="section">
+                <h2>Especialidades</h2>
+
+                <div class="skills">
+                    <span>Desenvolvimento de Sites</span>
+                    <span>Lojas Virtuais (E-commerce)</span>
+                    <span>Portais de Notícias</span>
+                    <span>Sistemas Web</span>
+                    <span>Plataformas SaaS</span>
+                    <span>Integração com APIs</span>
+                </div>
+
+            </div>
+
+            <div class="section">
+                <h2>Idiomas</h2>
+
+                <div class="info">Português - Nativo</div>
+                <div class="info">Inglês - Básico</div>
+
+            </div>
+
+        </div>
+
+
+        <div class="main">
+
+            <h2>Sobre Mim</h2>
+
+            <p>
+                Desenvolvedor Web Full Stack especializado na criação de sistemas web,
+                sites profissionais, lojas virtuais e portais de notícias.
+                Possuo experiência no desenvolvimento de plataformas SaaS,
+                integrações com APIs de pagamento, criação de sistemas administrativos
+                e soluções digitais personalizadas para empresas.
+                Focado em performance, segurança e boas práticas de desenvolvimento.
+            </p>
+
+
+            <h2>Experiência</h2>
+
+            <div class="job">
+                <h3>Desenvolvedor Web Freelancer</h3>
+
+                <ul>
+                    <li>Criação de sites profissionais e institucionais</li>
+                    <li>Desenvolvimento de sistemas administrativos personalizados</li>
+                    <li>Criação de lojas virtuais completas (E-commerce)</li>
+                    <li>Desenvolvimento de portais de notícias</li>
+                    <li>Integração com APIs de pagamento e serviços externos</li>
+                </ul>
+
+            </div>
+
+
+            <h2>Projetos</h2>
+
+            <ul>
+                <li>Sistema de Gestão para Gráficas (SaaS)</li>
+                <li>Sistema de Delivery Online</li>
+                <li>Cardápio Digital com pagamento PIX</li>
+                <li>Simulador de Crédito e Vendas no Cartão</li>
+                <li>Plataforma Web para gestão empresarial</li>
+            </ul>
+
+
+            <h2>Formação</h2>
+
+            <div class="job">
+
+                <h3>Desenvolvimento Web</h3>
+                <span>Estudos Autodidata / Cursos Online</span>
+
+                <ul>
+                    <li>PHP e Laravel</li>
+                    <li>JavaScript Moderno</li>
+                    <li>Arquitetura de Sistemas Web</li>
+                    <li>APIs REST e Integrações</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
